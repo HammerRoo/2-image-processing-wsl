@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.рус
+*.jpg
+*.png
+*.avi
+*.mp4
+*.dat
+temp_*
+*.weights
+*.jpeg
+*.bmp
